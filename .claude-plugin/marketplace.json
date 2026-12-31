@@ -1,0 +1,17 @@
+{
+  "name": "ai-in-practice",
+  "description": "Plugins from the ai-in-practice projects",
+  "owner": { "name": "ai-in-practice-linkedin-project" },
+  "plugins": [
+    {
+      "name": "logic-auditor",
+      "description": "Examination by a real Designer, Logic Agent and Audit Agent",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ai-in-practice-linkedin-project/logic-auditor.git",
+        "path": "plugin",
+        "sha": "d027490f53211cd402e4778837eb0b5bee69b860"
+      }
+    }
+  ]
+}
