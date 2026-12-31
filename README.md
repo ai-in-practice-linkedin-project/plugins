@@ -3,7 +3,8 @@
 The list `ai-in-practice`: one address from which the plugins of the ai-in-practice projects are installed. The list
 only points to them. Each project stays in its own repository, and you install only the plugins you want.
 
-Status on 2026-12-31: no installation from this list has been tried yet.
+Status on 2026-12-31: installing from this list has been tried in Claude Code and succeeded. The Claude app, claude.ai
+and an update have not been tried yet.
 
 ## Plugins
 
